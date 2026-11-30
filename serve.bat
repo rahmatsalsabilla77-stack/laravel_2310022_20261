@@ -1,0 +1,3 @@
+@echo off
+echo Menjalankan Laravel Backend dengan PHP 8.4...
+"C:\laragon\bin\php\php.8.4\php.exe" artisan serve --host=0.0.0.0 --port=8000
