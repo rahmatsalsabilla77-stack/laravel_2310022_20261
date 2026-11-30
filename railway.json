@@ -5,7 +5,7 @@
     "dockerfilePath": "Dockerfile"
   },
   "deploy": {
-    "startCommand": "php artisan migrate --force && (php artisan storage:link 2>/dev/null || true) && php artisan serve --host=0.0.0.0 --port=$PORT",
+    "startCommand": "sh -c 'php artisan migrate --force && (php artisan storage:link || true) && exec php artisan serve --host=0.0.0.0 --port=${PORT:-8000}'",
     "restartPolicyType": "ON_FAILURE",
     "restartPolicyMaxRetries": 10
   }
